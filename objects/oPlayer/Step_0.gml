@@ -13,4 +13,3 @@ if place_meeting(x,y+1,oFloor){
 }
 
 move_and_collide(speedX, speedY, oFloor)
-

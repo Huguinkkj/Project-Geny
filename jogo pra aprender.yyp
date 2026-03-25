@@ -29,6 +29,7 @@
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Flag","path":"sprites/Flag/Flag.yy",},},
     {"id":{"name":"Floor","path":"sprites/Floor/Floor.yy",},},
+    {"id":{"name":"miglindo","path":"sprites/miglindo/miglindo.yy",},},
     {"id":{"name":"Player","path":"sprites/Player/Player.yy",},},
     {"id":{"name":"Spike","path":"sprites/Spike/Spike.yy",},},
   ],
